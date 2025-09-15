@@ -1,0 +1,21 @@
+.h1{
+    font-family: 'Roboto', sans-serif;
+    scr: url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+}
+.intro{
+    font-size: 18px;
+    font-style: italic;
+    font-weight:bold;
+    Text-align: justify; 
+}
+.quote{
+    font-style: italic;
+    font-size: 20px;
+    text-decoration: underline;
+    font-weight:lighter
+}
+.note{
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}

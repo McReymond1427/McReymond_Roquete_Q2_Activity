@@ -1,0 +1,24 @@
+.border_align{
+    justify-content: center;
+    align-items: center;
+    display:flex    
+}
+.container{
+    font-family: monospace;
+    font-size: 16px;
+    padding: 10px 20px 30px;
+    width: 300px;
+    height: 400px;
+    border: 5px solid rgb(255, 0, 0);
+    background: #adae4d;
+}
+.line{
+    padding: 10px 20px 30px;
+    font-size: .9rem;
+    width: auto;
+    height: 100px;
+    background: #eaeb82;
+    border: 5px solid rgb(207, 131, 7);
+    border-style: dashed;
+    overflow-y: scroll;
+}
