@@ -1,0 +1,179 @@
+.Teacher {
+    background-color: bisque;
+    width: auto;
+    height: 20px;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+    font-size: 10px;
+    font-weight: bold;
+}
+.time {
+    
+    background-color: rgb(127, 227, 227);
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+    font-size: 10px;
+    font-weight: bold;
+}
+.container table{
+    width: 120vh;
+    border-collapse: collapse;
+    border-radius: 10px;
+}
+.minute{
+    background-color: rgb(15, 227, 206);
+    border: 2px solid black;
+    text-align: center;
+    font-size: 10px;
+    font-weight: bold;
+    width: auto;
+    height: 20px;
+    border: 2px solid black;
+}
+.minute1{
+    background-color: rgb(15, 227, 206);
+    border: 2px solid black;
+    text-align: center;
+    font-size: 10px;
+    font-weight: bold;
+    width: auto;
+    height: 20px;
+    border: 2px solid black;
+}
+.day{
+    background-color: rgb(127, 227, 159);
+    border: 2px solid black;
+    text-align: center;
+    font-size: 10px;
+    font-weight: bold;
+    width: auto;
+    height: 20px;
+    border: 2px solid black;
+}
+.Teacher:hover{
+    background-color: rgb(88, 161, 240);
+}
+.Teacher-eapp:hover{
+    background-color: rgb(88, 161, 240);
+}
+.Teacher-pr:hover{
+    background-color: rgb(88, 161, 240);
+}
+.Teacher-ucsp:hover{
+    background-color: rgb(88, 161, 240);
+}
+.Teacher-entrep:hover{
+    background-color: rgb(88, 161, 240);
+}
+.Teacher-pl:hover{
+    background-color: rgb(88, 161, 240);
+}
+.Teacher-phil:hover{
+    background-color: rgb(88, 161, 240);
+}
+.Teacher-spec:hover{
+    background-color: rgb(88, 161, 240);
+    
+}
+.Teacher-hr:hover{
+    background-color: rgb(88, 161, 240);
+}
+.Teacher-fr:hover{
+    background-color: rgb(88, 161, 240);
+}
+.container {
+    margin: 0 auto;
+    max-width: 1000px;
+}
+.Teacher-pr{
+    background-color: rgb(179, 193, 52);
+    width: auto;
+    height: 20px;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+    font-size: 10px;
+    font-weight: bold;
+}
+.Teacher-ucsp{
+    background-color: rgb(89, 222, 145);
+    width: auto;
+    height: 20px;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+    font-size: 10px;
+    font-weight: bold;
+}
+.Teacher-entrep{
+    background-color: rgb(171, 232, 51);
+    width: auto;
+    height: 20px;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+    font-size: 10px;
+    font-weight: bold;
+}
+.Teacher-pl{
+    background-color: rgb(58, 124, 165);
+    width: auto;
+    height: 20px;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+    font-size: 10px;
+    font-weight: bold;
+}
+.Teacher-phil{
+    background-color: rgb(248, 105, 165);
+    width: auto;
+    height: 20px;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+    font-size: 10px;
+    font-weight: bold;
+}
+.Teacher-eapp{
+    background-color: rgb(245, 255, 105);
+    width: auto;
+    height: 20px;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+    font-size: 10px;
+    font-weight: bold;
+}
+.Teacher-spec{
+    background-color: rgb(54, 193, 181);
+    width: auto;
+    height: 20px;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+    font-size: 10px;
+    font-weight: bold;
+}
+.Teacher-hr{
+    background-color: rgb(243, 192, 130);
+    width: auto;
+    height: 20px;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+    font-size: 10px;
+    font-weight: bold;
+}
+.Teacher-fr{
+    background-color: rgb(89, 211, 222);
+    width: auto;
+    height: 20px;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+    font-size: 10px;
+    font-weight: bold;
+}
