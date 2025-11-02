@@ -1,0 +1,26 @@
+a:link {
+    color: blue;
+    text-decoration: none;
+}
+a:visited{
+    color: red;
+}
+a:hover{
+    color:aqua;
+    text-decoration: underline;
+}
+a:active{
+    color: black;
+}
+a.button1{
+    display: inline-block;
+    background-color: blue;
+    color: white;
+    padding: 10px, 20px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+a.button1:hover{
+    color:blueviolet;
+    font-size: xx-large;
+}
